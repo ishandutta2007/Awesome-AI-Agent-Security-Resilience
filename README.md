@@ -40,6 +40,10 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 
 
+## Sector Overview & Market Dynamics
+
+The global AI security and agentic resilience market is estimated at **$4.5B–$6.0B+ in 2026–2027** and is projected to grow at over 30% CAGR as enterprises deploy autonomous agents across production workflows. The sector is **moderately fragmented and rapidly consolidating**: specialized startups (e.g., Protect AI, Lakera, Zenity, CalypsoAI, Robust Intelligence) are being acquired by major cybersecurity and cloud platforms (Palo Alto Networks, Check Point, F5, Cisco, Google/Wiz), while data-resilience incumbents (Cohesity, Rubrik) expand into agentic state recovery.
+
 ## SaaS/Hosted Platforms
 
 | Platform | Description | Pricing | Free Tier Limit | Company Size (Revenue / Valuation) |
