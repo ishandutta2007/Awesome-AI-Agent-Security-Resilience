@@ -69,40 +69,40 @@ The global AI security and agentic resilience market is estimated at **$4.5B–$
 
 ## 🛠️ Open-Source GitHub Projects
 
-- **[OpenHands](https://github.com/OpenHands/OpenHands)** [![GitHub stars](https://img.shields.io/github/stars/OpenHands/OpenHands?style=social&color=white)](https://github.com/OpenHands/OpenHands/stargazers)  
+- **[OpenHands](https://github.com/OpenHands/OpenHands)** [![GitHub_Stars](https://img.shields.io/github/stars/OpenHands/OpenHands?style=social&color=white)](https://github.com/OpenHands/OpenHands/stargazers)  
   Autonomous coding agent platform built with isolated Docker runtime sandboxes to contain agent actions and protect host filesystems from unintended mutations.
 
-- **[NVIDIA Garak](https://github.com/NVIDIA/garak)** [![GitHub stars](https://img.shields.io/github/stars/NVIDIA/garak?style=social&color=white)](https://github.com/NVIDIA/garak/stargazers)  
+- **[NVIDIA Garak](https://github.com/NVIDIA/garak)** [![GitHub_Stars](https://img.shields.io/github/stars/NVIDIA/garak?style=social&color=white)](https://github.com/NVIDIA/garak/stargazers)  
   LLM and AI agent vulnerability scanner that probes models and agentic pipelines for prompt injection, data leakage, jailbreaks, and hallucination risks.
 
-- **[Guardrails AI](https://github.com/guardrails-ai/guardrails)** [![GitHub stars](https://img.shields.io/github/stars/guardrails-ai/guardrails?style=social&color=white)](https://github.com/guardrails-ai/guardrails/stargazers)  
+- **[Guardrails AI](https://github.com/guardrails-ai/guardrails)** [![GitHub_Stars](https://img.shields.io/github/stars/guardrails-ai/guardrails?style=social&color=white)](https://github.com/guardrails-ai/guardrails/stargazers)  
   Open-source Python framework for adding structured input/output validation, PII filtering, and runtime safety guardrails to LLM and agent workflows.
 
-- **[OpenLIT](https://github.com/openlit/openlit)** [![GitHub stars](https://img.shields.io/github/stars/openlit/openlit?style=social&color=white)](https://github.com/openlit/openlit/stargazers)  
+- **[OpenLIT](https://github.com/openlit/openlit)** [![GitHub_Stars](https://img.shields.io/github/stars/openlit/openlit?style=social&color=white)](https://github.com/openlit/openlit/stargazers)  
   OpenTelemetry-native AI agent and LLM observability platform featuring self-hosted tracing, runtime guardrails, prompt versioning, and evaluation pipelines.
 
-- **[LLM Guard (Protect AI)](https://github.com/protectai/llm-guard)** [![GitHub stars](https://img.shields.io/github/stars/protectai/llm-guard?style=social&color=white)](https://github.com/protectai/llm-guard/stargazers)  
+- **[LLM Guard (Protect AI)](https://github.com/protectai/llm-guard)** [![GitHub_Stars](https://img.shields.io/github/stars/protectai/llm-guard?style=social&color=white)](https://github.com/protectai/llm-guard/stargazers)  
   Comprehensive security toolkit for LLM and agent interactions providing prompt sanitization, secret detection, and toxicity/injection defense.
 
-- **[AWS Sample AI Security Posture Management (AI-SPM)](https://github.com/aws-samples/sample-ai-security-posture-management)** [![GitHub stars](https://img.shields.io/github/stars/aws-samples/sample-ai-security-posture-management?style=social&color=white)](https://github.com/aws-samples/sample-ai-security-posture-management/stargazers)  
+- **[AWS Sample AI Security Posture Management (AI-SPM)](https://github.com/aws-samples/sample-ai-security-posture-management)** [![GitHub_Stars](https://img.shields.io/github/stars/aws-samples/sample-ai-security-posture-management?style=social&color=white)](https://github.com/aws-samples/sample-ai-security-posture-management/stargazers)  
   In-account, extensible open-source AI-SPM and AIDR framework for AI agents featuring asset discovery, OWASP ASI01–ASI10 posture rules, execution-role privilege analysis, and automated quarantine/revocation.
 
-- **[NVIDIA SkillSpector](https://github.com/NVIDIA/SkillSpector)** [![GitHub stars](https://img.shields.io/github/stars/NVIDIA/SkillSpector?style=social&color=white)](https://github.com/NVIDIA/SkillSpector/stargazers)  
+- **[NVIDIA SkillSpector](https://github.com/NVIDIA/SkillSpector)** [![GitHub_Stars](https://img.shields.io/github/stars/NVIDIA/SkillSpector?style=social&color=white)](https://github.com/NVIDIA/SkillSpector/stargazers)  
   Static security scanner for AI agent skills and MCP plugins that detects 71 risk patterns—including memory poisoning, privilege escalation, and tool poisoning—prior to installation.
 
-- **[ShipSafe](https://github.com/asamassekou10/ship-safe)** [![GitHub stars](https://img.shields.io/github/stars/asamassekou10/ship-safe?style=social&color=white)](https://github.com/asamassekou10/ship-safe/stargazers)  
+- **[ShipSafe](https://github.com/asamassekou10/ship-safe)** [![GitHub_Stars](https://img.shields.io/github/stars/asamassekou10/ship-safe?style=social&color=white)](https://github.com/asamassekou10/ship-safe/stargazers)  
   Local-first CLI security auditor deploying 28+ specialized agents to inspect AI-generated code, MCP configurations, and RAG pipelines for hijacking, injection, and secret leaks.
 
-- **[OWASP Secure Agent Playbook](https://github.com/OWASP/secure-agent-playbook)** [![GitHub stars](https://img.shields.io/github/stars/OWASP/secure-agent-playbook?style=social&color=white)](https://github.com/OWASP/secure-agent-playbook/stargazers)  
+- **[OWASP Secure Agent Playbook](https://github.com/OWASP/secure-agent-playbook)** [![GitHub_Stars](https://img.shields.io/github/stars/OWASP/secure-agent-playbook?style=social&color=white)](https://github.com/OWASP/secure-agent-playbook/stargazers)  
   Structured, OWASP-grounded security engineering playbook providing 18 automated procedures for dependency CVE scanning, multi-agent threat modeling, and compliance mapping.
 
-- **[OWASP Agent Memory Guard](https://github.com/ProjectRecon/awesome-ai-agents-security)** [![GitHub stars](https://img.shields.io/github/stars/ProjectRecon/awesome-ai-agents-security?style=social&color=white)](https://github.com/ProjectRecon/awesome-ai-agents-security/stargazers)  
+- **[OWASP Agent Memory Guard](https://github.com/ProjectRecon/awesome-ai-agents-security)** [![GitHub_Stars](https://img.shields.io/github/stars/ProjectRecon/awesome-ai-agents-security?style=social&color=white)](https://github.com/ProjectRecon/awesome-ai-agents-security/stargazers)  
   Official OWASP middleware for LangChain, AutoGen, and CrewAI that detects, sanitizes, and blocks AI agent memory poisoning attacks (OWASP ASI06) with full audit logging.
 
-- **[Adrian-OSS](https://github.com/secureagentics/Adrian-OSS)** [![GitHub stars](https://img.shields.io/github/stars/secureagentics/Adrian-OSS?style=social&color=white)](https://github.com/secureagentics/Adrian-OSS/stargazers)  
+- **[Adrian-OSS](https://github.com/secureagentics/Adrian-OSS)** [![GitHub_Stars](https://img.shields.io/github/stars/secureagentics/Adrian-OSS?style=social&color=white)](https://github.com/secureagentics/Adrian-OSS/stargazers)  
   Self-hosted, AARM-aligned runtime security monitoring and control engine that inspects agent reasoning traces and tool calls in real time to halt policy drift and malicious actions before execution.
 
-- **[Observra](https://github.com/open-agent-ai-security/observra)** [![GitHub stars](https://img.shields.io/github/stars/open-agent-ai-security/observra?style=social&color=white)](https://github.com/open-agent-ai-security/observra/stargazers)  
+- **[Observra](https://github.com/open-agent-ai-security/observra)** [![GitHub_Stars](https://img.shields.io/github/stars/open-agent-ai-security/observra?style=social&color=white)](https://github.com/open-agent-ai-security/observra/stargazers)  
   Open-source telemetry and behavior analytics framework providing structured visibility into agent execution flows, inter-agent communication, and runtime anomalies across major agent SDKs.
 
 - **[Praxen (Open Agent & AI Security Community)](https://open-agent-ai-security.github.io/)**  
