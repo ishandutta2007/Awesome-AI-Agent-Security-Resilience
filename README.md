@@ -1,122 +1,241 @@
 # Awesome-AI-Agent-Security-Resilience
 
-# Top AI Agent Security & Resilience Ecosystem
-
-**Curated List of SaaS Products & Open-Source GitHub Projects**  
-*Focused on AI Agent State Recovery, Dependency Visualization, Posture Management & Runtime Defense*  
-**Last updated: January 2027**
-
-This repository tracks notable **SaaS platforms** and **open-source projects** for **AI Agent Security & Resilience**. These tools map agent topologies and dependencies, protect agent memory and state, detect posture misconfigurations, block malicious tool executions, and enable point-in-time recovery or rewind when autonomous agents fail or get compromised.
-
-**Examples** include Cohesity Agent Resilience, Protect AI, Lakera, HiddenLayer, Wiz, Rubrik, Zenity, Noma Security, CalypsoAI, and Robust Intelligence (the category leaders). 
-
-**Open-source emphasis**: This section is heavily expanded with every major active project for self-hosting, agent state snapshotting and replay, dependency graph mapping, memory poisoning defense, and open AI Security Posture Management (AI-SPM) — ideal for security engineers, AI architects, and SecOps teams building resilient agentic infrastructure.
-
-Contributions welcome! Open a PR to add/update entries. Keep descriptions factual and link to official sites.
-
-## Table of Contents
-- [SaaS/Hosted Platforms](#saashosted-platforms)
-- [Open-Source GitHub Projects](#open-source-github-projects)
-- [How to Contribute](#how-to-contribute)
-- [Disclaimer](#disclaimer)
-
-## SaaS/Hosted Platforms
-
-- **[Cohesity Agent Resilience](https://www.cohesity.com/platform/agent-resilience/)**  
-  Enterprise cyber resilience solution that discovers AI agent dependencies, visualizes agent topology, protects agent memory and configurations, and restores compromised agents to trusted recovery points.
-
-- **[Rubrik Agent Cloud](https://www.rubrik.com/use-cases/agent-security)**  
-  Agentic cyber resilience platform that discovers autonomous agents, scopes per-action identities, enforces real-time intent policies, and rewinds damaged files, records, and configurations to a known-good state.
-
-- **[Zenity](https://zenity.io/)**  
-  Agentic AI security and governance platform providing AI-SPM, dependency and permission visibility, and real-time detection and response across SaaS copilots, low-code builders, and coding agents.
-
-- **[Noma Security](https://noma.security)**  
-  Unified AI lifecycle security platform offering AI Security Posture Management (AI-SPM), agentic access control, automated AI red-teaming, and runtime detection and response.
-
-- **[Protect AI](https://protectai.com)**  
-  End-to-end AI security suite delivering model vulnerability scanning, MLSecOps posture management, and runtime threat defense across agentic workflows.
-
-- **[Lakera](https://lakera.ai)**  
-  Real-time AI security firewall protecting autonomous agents and LLM applications against prompt injections, jailbreaks, and data exfiltration.
-
-- **[HiddenLayer](https://hiddenlayer.com)**  
-  Machine learning detection and response (MLDR) platform protecting AI models and autonomous agents against adversarial manipulation, state corruption, and extraction attacks.
-
-- **[Wiz for AI](https://wiz.io)**  
-  Cloud-native AI Security Posture Management (AI-SPM) that visualizes AI pipelines, detects shadow AI agents, maps toxic permission paths, and secures underlying cloud data stores.
-
-- **[CalypsoAI](https://calypsoai.com)**  
-  Enterprise AI security and governance platform combining inference-level guardrails, automated adversarial testing, and compliance auditing for agentic deployments.
-
-- **[Robust Intelligence (Cisco)](https://robustintelligence.com)**  
-  Continuous AI validation and firewall platform that stress-tests models and agents against vulnerabilities before deployment and enforces runtime resilience.
-
-
-## Open-Source GitHub Projects
-
-- **[AWS Sample AI Security Posture Management (AI-SPM)](https://github.com/aws-samples/sample-ai-security-posture-management)**  
-  In-account, extensible open-source AI-SPM and AIDR framework for AI agents featuring asset discovery, OWASP ASI01–ASI10 posture rules, execution-role privilege analysis, and automated quarantine/revocation.
-
-- **[OWASP Agent Memory Guard](https://github.com/ProjectRecon/awesome-ai-agents-security)**  
-  Official OWASP middleware for LangChain, AutoGen, and CrewAI that detects, sanitizes, and blocks AI agent memory poisoning attacks (OWASP ASI06) with full audit logging.
-
-- **[Adrian-OSS](https://github.com/secureagentics/Adrian-OSS)**  
-  Self-hosted, AARM-aligned runtime security monitoring and control engine that inspects agent reasoning traces and tool calls in real time to halt policy drift and malicious actions before execution.
-
-- **[Observra](https://github.com/open-agent-ai-security/observra)**  
-  Open-source telemetry and behavior analytics framework providing structured visibility into agent execution flows, inter-agent communication, and runtime anomalies across major agent SDKs.
-
-- **[Praxen (Open Agent & AI Security Community)](https://open-agent-ai-security.github.io/)**  
-  Open-source agent behavior verifier that compares an AI agent's declared security policy against runtime evidence and flags divergence from intended behavior.
-
-- **[OrcaReplay](https://github.com)**  
-  Time-travel debugging and resilience engine for AI agents allowing teams to record, snapshot, fork, and deterministically replay agent runs and tool states.
-
-- **[CodeCortex](https://github.com)**  
-  Open-source context intelligence and dependency graph engine for coding agents providing repository impact analysis, guarded edits, and structured memory isolation.
-
-- **[NVIDIA SkillSpector](https://github.com/NVIDIA/SkillSpector)**  
-  Static security scanner for AI agent skills and MCP plugins that detects 71 risk patterns—including memory poisoning, privilege escalation, and tool poisoning—prior to installation.
-
-- **[ShipSafe](https://github.com/asamassekou10/ship-safe)**  
-  Local-first CLI security auditor deploying 28+ specialized agents to inspect AI-generated code, MCP configurations, and RAG pipelines for hijacking, injection, and secret leaks.
-
-- **[OpenLit](https://github.com)**  
-  OpenTelemetry-native AI agent and LLM observability platform featuring self-hosted tracing, runtime guardrails, prompt versioning, and evaluation pipelines.
-
-- **[OpenHands](https://github.com)**  
-  Autonomous coding agent platform built with isolated Docker runtime sandboxes to contain agent actions and protect host filesystems from unintended mutations.
-
-- **[OWASP Secure Agent Playbook](https://github.com/OWASP/secure-agent-playbook)**  
-  Structured, OWASP-grounded security engineering playbook providing 18 automated procedures for dependency CVE scanning, multi-agent threat modeling, and compliance mapping.
-
-### Additional Strong Open-Source Options
-
-- **[Agenttrail](https://github.com)** for live visual dependency and workspace mapping of what local coding agents are modifying in real time.
-- **[Tracely-ai](https://github.com)** for trace-native CI/CD that freezes production agent failures into deterministic regression tests.
-- **[SupraWall Plugins](https://github.com)** for deterministic zero-trust guardrails, prompt injection defense, and PII scrubbing across MCP and LangChain.
-- **[ScannerAgent](https://github.com)** for sandboxed, scope-locked DAST/SAST security testing using LangGraph and MCP.
-- **[Akili](https://github.com)** for self-hosted orchestration, governance, and safe automation of AI agents across infrastructure.
-
-**Frameworks for building custom systems**: Combine **AWS AI-SPM** or **Adrian-OSS** with **OWASP Agent Memory Guard**, **Observra** (OpenTelemetry), and **OrcaReplay** to build end-to-end agent dependency visibility, runtime enforcement, and state recovery.
-
-## How to Contribute
-
-1. Fork the repo.
-2. Add/edit entries in `README.md` (follow existing format).
-3. Include: name, link, 1–2 sentence description, and whether it's SaaS or open-source.
-4. Submit PR with a short explanation.
-
-Star the repo if you find it useful!
-
-## Disclaimer
-
-- This is a **community-curated** list — not exhaustive and not an endorsement.
-- AI agent resilience tools help contain blast radius and recover state, but organizations must still enforce least-privilege IAM, immutable backups, and human-in-the-loop approvals for destructive actions.
-- Self-hosted open-source solutions require proper network isolation, credential vaulting, and continuous monitoring.
-
----
-
-**Made for security engineers, AI architects, cyber resilience teams, and open-source builders.**  
+## Top AI Agent Security & Resilience Ecosystem
+
+
+
+**Curated List of SaaS Products & Open-Source GitHub Projects**  
+
+*Focused on AI Agent State Recovery, Dependency Visualization, Posture Management & Runtime Defense*  
+
+**Last updated: January 2027**
+
+
+
+This repository tracks notable **SaaS platforms** and **open-source projects** for **AI Agent Security & Resilience**. These tools map agent topologies and dependencies, protect agent memory and state, detect posture misconfigurations, block malicious tool executions, and enable point-in-time recovery or rewind when autonomous agents fail or get compromised.
+
+
+
+**Examples** include Cohesity Agent Resilience, Protect AI, Lakera, HiddenLayer, Wiz, Rubrik, Zenity, Noma Security, CalypsoAI, and Robust Intelligence (the category leaders). 
+
+
+
+**Open-source emphasis**: This section is heavily expanded with every major active project for self-hosting, agent state snapshotting and replay, dependency graph mapping, memory poisoning defense, and open AI Security Posture Management (AI-SPM) — ideal for security engineers, AI architects, and SecOps teams building resilient agentic infrastructure.
+
+
+
+Contributions welcome! Open a PR to add/update entries. Keep descriptions factual and link to official sites.
+
+
+
+## Table of Contents
+
+- [SaaS/Hosted Platforms](#saashosted-platforms)
+
+- [Open-Source GitHub Projects](#open-source-github-projects)
+
+- [How to Contribute](#how-to-contribute)
+
+- [Disclaimer](#disclaimer)
+
+
+
+## SaaS/Hosted Platforms
+
+
+
+- **[Cohesity Agent Resilience](https://www.cohesity.com/platform/agent-resilience/)**  
+
+  Enterprise cyber resilience solution that discovers AI agent dependencies, visualizes agent topology, protects agent memory and configurations, and restores compromised agents to trusted recovery points.
+
+
+
+- **[Rubrik Agent Cloud](https://www.rubrik.com/use-cases/agent-security)**  
+
+  Agentic cyber resilience platform that discovers autonomous agents, scopes per-action identities, enforces real-time intent policies, and rewinds damaged files, records, and configurations to a known-good state.
+
+
+
+- **[Zenity](https://zenity.io/)**  
+
+  Agentic AI security and governance platform providing AI-SPM, dependency and permission visibility, and real-time detection and response across SaaS copilots, low-code builders, and coding agents.
+
+
+
+- **[Noma Security](https://noma.security)**  
+
+  Unified AI lifecycle security platform offering AI Security Posture Management (AI-SPM), agentic access control, automated AI red-teaming, and runtime detection and response.
+
+
+
+- **[Protect AI](https://protectai.com)**  
+
+  End-to-end AI security suite delivering model vulnerability scanning, MLSecOps posture management, and runtime threat defense across agentic workflows.
+
+
+
+- **[Lakera](https://lakera.ai)**  
+
+  Real-time AI security firewall protecting autonomous agents and LLM applications against prompt injections, jailbreaks, and data exfiltration.
+
+
+
+- **[HiddenLayer](https://hiddenlayer.com)**  
+
+  Machine learning detection and response (MLDR) platform protecting AI models and autonomous agents against adversarial manipulation, state corruption, and extraction attacks.
+
+
+
+- **[Wiz for AI](https://wiz.io)**  
+
+  Cloud-native AI Security Posture Management (AI-SPM) that visualizes AI pipelines, detects shadow AI agents, maps toxic permission paths, and secures underlying cloud data stores.
+
+
+
+- **[CalypsoAI](https://calypsoai.com)**  
+
+  Enterprise AI security and governance platform combining inference-level guardrails, automated adversarial testing, and compliance auditing for agentic deployments.
+
+
+
+- **[Robust Intelligence (Cisco)](https://robustintelligence.com)**  
+
+  Continuous AI validation and firewall platform that stress-tests models and agents against vulnerabilities before deployment and enforces runtime resilience.
+
+
+
+
+
+## Open-Source GitHub Projects
+
+
+
+- **[AWS Sample AI Security Posture Management (AI-SPM)](https://github.com/aws-samples/sample-ai-security-posture-management)**  
+
+  In-account, extensible open-source AI-SPM and AIDR framework for AI agents featuring asset discovery, OWASP ASI01–ASI10 posture rules, execution-role privilege analysis, and automated quarantine/revocation.
+
+
+
+- **[OWASP Agent Memory Guard](https://github.com/ProjectRecon/awesome-ai-agents-security)**  
+
+  Official OWASP middleware for LangChain, AutoGen, and CrewAI that detects, sanitizes, and blocks AI agent memory poisoning attacks (OWASP ASI06) with full audit logging.
+
+
+
+- **[Adrian-OSS](https://github.com/secureagentics/Adrian-OSS)**  
+
+  Self-hosted, AARM-aligned runtime security monitoring and control engine that inspects agent reasoning traces and tool calls in real time to halt policy drift and malicious actions before execution.
+
+
+
+- **[Observra](https://github.com/open-agent-ai-security/observra)**  
+
+  Open-source telemetry and behavior analytics framework providing structured visibility into agent execution flows, inter-agent communication, and runtime anomalies across major agent SDKs.
+
+
+
+- **[Praxen (Open Agent & AI Security Community)](https://open-agent-ai-security.github.io/)**  
+
+  Open-source agent behavior verifier that compares an AI agent's declared security policy against runtime evidence and flags divergence from intended behavior.
+
+
+
+- **[OrcaReplay](https://github.com)**  
+
+  Time-travel debugging and resilience engine for AI agents allowing teams to record, snapshot, fork, and deterministically replay agent runs and tool states.
+
+
+
+- **[CodeCortex](https://github.com)**  
+
+  Open-source context intelligence and dependency graph engine for coding agents providing repository impact analysis, guarded edits, and structured memory isolation.
+
+
+
+- **[NVIDIA SkillSpector](https://github.com/NVIDIA/SkillSpector)**  
+
+  Static security scanner for AI agent skills and MCP plugins that detects 71 risk patterns—including memory poisoning, privilege escalation, and tool poisoning—prior to installation.
+
+
+
+- **[ShipSafe](https://github.com/asamassekou10/ship-safe)**  
+
+  Local-first CLI security auditor deploying 28+ specialized agents to inspect AI-generated code, MCP configurations, and RAG pipelines for hijacking, injection, and secret leaks.
+
+
+
+- **[OpenLit](https://github.com)**  
+
+  OpenTelemetry-native AI agent and LLM observability platform featuring self-hosted tracing, runtime guardrails, prompt versioning, and evaluation pipelines.
+
+
+
+- **[OpenHands](https://github.com)**  
+
+  Autonomous coding agent platform built with isolated Docker runtime sandboxes to contain agent actions and protect host filesystems from unintended mutations.
+
+
+
+- **[OWASP Secure Agent Playbook](https://github.com/OWASP/secure-agent-playbook)**  
+
+  Structured, OWASP-grounded security engineering playbook providing 18 automated procedures for dependency CVE scanning, multi-agent threat modeling, and compliance mapping.
+
+
+
+### Additional Strong Open-Source Options
+
+
+
+- **[Agenttrail](https://github.com)** for live visual dependency and workspace mapping of what local coding agents are modifying in real time.
+
+- **[Tracely-ai](https://github.com)** for trace-native CI/CD that freezes production agent failures into deterministic regression tests.
+
+- **[SupraWall Plugins](https://github.com)** for deterministic zero-trust guardrails, prompt injection defense, and PII scrubbing across MCP and LangChain.
+
+- **[ScannerAgent](https://github.com)** for sandboxed, scope-locked DAST/SAST security testing using LangGraph and MCP.
+
+- **[Akili](https://github.com)** for self-hosted orchestration, governance, and safe automation of AI agents across infrastructure.
+
+
+
+**Frameworks for building custom systems**: Combine **AWS AI-SPM** or **Adrian-OSS** with **OWASP Agent Memory Guard**, **Observra** (OpenTelemetry), and **OrcaReplay** to build end-to-end agent dependency visibility, runtime enforcement, and state recovery.
+
+
+
+## How to Contribute
+
+
+
+1. Fork the repo.
+
+2. Add/edit entries in `README.md` (follow existing format).
+
+3. Include: name, link, 1–2 sentence description, and whether it's SaaS or open-source.
+
+4. Submit PR with a short explanation.
+
+
+
+Star the repo if you find it useful!
+
+
+
+## Disclaimer
+
+
+
+- This is a **community-curated** list — not exhaustive and not an endorsement.
+
+- AI agent resilience tools help contain blast radius and recover state, but organizations must still enforce least-privilege IAM, immutable backups, and human-in-the-loop approvals for destructive actions.
+
+- Self-hosted open-source solutions require proper network isolation, credential vaulting, and continuous monitoring.
+
+
+
+---
+
+
+
+**Made for security engineers, AI architects, cyber resilience teams, and open-source builders.**  
+
 Let's make autonomous AI agents more observable, recoverable, and resilient.
