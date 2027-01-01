@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Cohesity Agent Resilience](https://www.cohesity.com/platform/agent-resilience/)**  
-
-  Enterprise cyber resilience solution that discovers AI agent dependencies, visualizes agent topology, protects agent memory and configurations, and restores compromised agents to trusted recovery points.
-
-
-
-- **[Rubrik Agent Cloud](https://www.rubrik.com/use-cases/agent-security)**  
-
-  Agentic cyber resilience platform that discovers autonomous agents, scopes per-action identities, enforces real-time intent policies, and rewinds damaged files, records, and configurations to a known-good state.
-
-
-
-- **[Zenity](https://zenity.io/)**  
-
-  Agentic AI security and governance platform providing AI-SPM, dependency and permission visibility, and real-time detection and response across SaaS copilots, low-code builders, and coding agents.
-
-
-
-- **[Noma Security](https://noma.security)**  
-
-  Unified AI lifecycle security platform offering AI Security Posture Management (AI-SPM), agentic access control, automated AI red-teaming, and runtime detection and response.
-
-
-
-- **[Protect AI](https://protectai.com)**  
-
-  End-to-end AI security suite delivering model vulnerability scanning, MLSecOps posture management, and runtime threat defense across agentic workflows.
-
-
-
-- **[Lakera](https://lakera.ai)**  
-
-  Real-time AI security firewall protecting autonomous agents and LLM applications against prompt injections, jailbreaks, and data exfiltration.
-
-
-
-- **[HiddenLayer](https://hiddenlayer.com)**  
-
-  Machine learning detection and response (MLDR) platform protecting AI models and autonomous agents against adversarial manipulation, state corruption, and extraction attacks.
-
-
-
-- **[Wiz for AI](https://wiz.io)**  
-
-  Cloud-native AI Security Posture Management (AI-SPM) that visualizes AI pipelines, detects shadow AI agents, maps toxic permission paths, and secures underlying cloud data stores.
-
-
-
-- **[CalypsoAI](https://calypsoai.com)**  
-
-  Enterprise AI security and governance platform combining inference-level guardrails, automated adversarial testing, and compliance auditing for agentic deployments.
-
-
-
-- **[Robust Intelligence (Cisco)](https://robustintelligence.com)**  
-
-  Continuous AI validation and firewall platform that stress-tests models and agents against vulnerabilities before deployment and enforces runtime resilience.
+| Platform | Description | Pricing | Free Tier Limit | Company Size (Revenue / Valuation) |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Robust Intelligence (Cisco)](https://robustintelligence.com)** | Continuous AI validation and firewall platform (Cisco AI Defense) that stress-tests models and agents against vulnerabilities before deployment and enforces runtime resilience. | Starts ~$2,500+/mo (enterprise) | Free Explorer Edition (self-service app red-teaming) | ~$530B market cap / $63.3B rev (Cisco) |
+| **[Wiz for AI](https://wiz.io)** | Cloud-native AI Security Posture Management (AI-SPM) that visualizes AI pipelines, detects shadow AI agents, maps toxic permission paths, and secures underlying cloud data stores. | Starts ~$2,083/mo ($25,000+/yr base) | Time-limited enterprise free trial | $32B acquisition (Google) / $1B+ ARR |
+| **[Rubrik Agent Cloud](https://www.rubrik.com/use-cases/agent-security)** | Agentic cyber resilience platform that discovers autonomous agents, scopes per-action identities, enforces real-time intent policies, and rewinds damaged files, records, and configurations to a known-good state. | Starts ~$4,750/mo (~$57,000/yr avg) | Scoped SaaS PoC / M365 trial (via sales) | ~$30B market cap / $1.46B ARR |
+| **[Cohesity Agent Resilience](https://www.cohesity.com/platform/agent-resilience/)** | Enterprise cyber resilience solution that discovers AI agent dependencies, visualizes agent topology, protects agent memory and configurations, and restores compromised agents to trusted recovery points. | Starts ~$2,500+/mo (enterprise capacity) | 30-day free trial (sales-assisted) | ~$8B valuation / $1.7B rev |
+| **[HiddenLayer](https://hiddenlayer.com)** | Machine learning detection and response (MLDR) platform protecting AI models and autonomous agents against adversarial manipulation, state corruption, and extraction attacks. | Starts ~$500/mo (entry-level plan) | Limited exploration tier / PoC trial | ~$1B est. valuation / $10M–$34M ARR |
+| **[Protect AI](https://protectai.com)** | End-to-end AI security suite (acquired by Palo Alto Networks) delivering model vulnerability scanning, MLSecOps posture management, and runtime threat defense across agentic workflows. | Starts ~$2,500+/mo (Prisma AIRS credits) | Enterprise PoC license + free OSS tools (ModelScan, Rebuff) | $700M acquisition (Palo Alto Networks) |
+| **[Zenity](https://zenity.io/)** | Agentic AI security and governance platform providing AI-SPM, dependency and permission visibility, and real-time detection and response across SaaS copilots, low-code builders, and coding agents. | Starts ~$1,500+/mo (enterprise AI-SPM) | 30-day free trial (via sales) + free Security Assessment Hub | ~$700M acquisition (F5) / $10M+ ARR |
+| **[Noma Security](https://noma.security)** | Unified AI lifecycle security platform offering AI Security Posture Management (AI-SPM), agentic access control, automated AI red-teaming, and runtime detection and response. | Starts ~$2,000+/mo (enterprise AI/MCP assets) | Custom PoC evaluation (via sales) | $400M valuation |
+| **[Lakera](https://lakera.ai)** | Real-time AI security firewall protecting autonomous agents and LLM applications against prompt injections, jailbreaks, and data exfiltration. | Starts $99+/mo (Pro/Enterprise) | Free Community tier: 10,000 API reqs/mo, 8K token prompts | ~$300M acquisition (Check Point) |
+| **[CalypsoAI](https://calypsoai.com)** | Enterprise AI security and governance platform combining inference-level guardrails, automated adversarial testing, and compliance auditing for agentic deployments. | Starts ~$2,000+/mo (enterprise inference) | Scoped PoC evaluation (via sales) | ~$180M acquisition (F5) |
 
 
 
