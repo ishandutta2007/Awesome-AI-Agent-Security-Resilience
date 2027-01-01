@@ -167,3 +167,13 @@ Star the repo if you find it useful!
 **Made for security engineers, AI architects, cyber resilience teams, and open-source builders.**  
 
 Let's make autonomous AI agents more observable, recoverable, and resilient.
+
+## 📈 Star History
+
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-AI-Agent-Security-Resilience&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-AI-Agent-Security-Resilience&type=date&legend=top-left)
+
+## 💖 Support
+
+Thank you for exploring **Awesome AI Agent Security & Resilience**! If you find this curated list helpful, please consider **starring, forking, and sharing** the repository with your network.
+
+<a href="https://github.com/sponsors/ishandutta2007"><img src="https://img.shields.io/badge/Sponsor-%E2%9D%A4-ea4aaa?style=for-the-badge&logo=github" alt="Sponsor on GitHub"/></a>
