@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/banner.svg" alt="Awesome AI Agent Security and Resilience Banner" width="100%"/>
+</p>
+
 # Awesome AI Agent Security & Resilience
 
 ## The Definitive AI Agent Security, AI-SPM & Agentic Resilience Ecosystem
