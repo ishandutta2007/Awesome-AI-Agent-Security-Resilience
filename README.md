@@ -26,7 +26,7 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 
 
-## Table of Contents
+## 📋 Table of Contents
 
 - [SaaS/Hosted Platforms](#saashosted-platforms)
 
@@ -38,11 +38,11 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 
 
-## Sector Overview & Market Dynamics
+## 📊 Sector Overview & Market Dynamics
 
 The global AI security and agentic resilience market is estimated at **$4.5B–$6.0B+ in 2026–2027** and is projected to grow at over 30% CAGR as enterprises deploy autonomous agents across production workflows. The sector is **moderately fragmented and rapidly consolidating**: specialized startups (e.g., Protect AI, Lakera, Zenity, CalypsoAI, Robust Intelligence) are being acquired by major cybersecurity and cloud platforms (Palo Alto Networks, Check Point, F5, Cisco, Google/Wiz), while data-resilience incumbents (Cohesity, Rubrik) expand into agentic state recovery.
 
-## SaaS/Hosted Platforms
+## ☁️ SaaS/Hosted Platforms
 
 | Platform | Description | Pricing | Free Tier Limit | Company Size (Revenue / Valuation) |
 | :--- | :--- | :--- | :--- | :--- |
@@ -61,7 +61,7 @@ The global AI security and agentic resilience market is estimated at **$4.5B–$
 
 
 
-## Open-Source GitHub Projects
+## 🛠️ Open-Source GitHub Projects
 
 - **[OpenHands](https://github.com/OpenHands/OpenHands)** [![GitHub stars](https://img.shields.io/github/stars/OpenHands/OpenHands?style=social&color=white)](https://github.com/OpenHands/OpenHands/stargazers)  
   Autonomous coding agent platform built with isolated Docker runtime sandboxes to contain agent actions and protect host filesystems from unintended mutations.
@@ -104,7 +104,7 @@ The global AI security and agentic resilience market is estimated at **$4.5B–$
 
 
 
-### Additional Strong Open-Source Options
+### 🧩 Additional Strong Open-Source Options
 
 
 
@@ -124,7 +124,7 @@ The global AI security and agentic resilience market is estimated at **$4.5B–$
 
 
 
-## How to Contribute
+## 🤝 How to Contribute
 
 
 
@@ -142,7 +142,7 @@ Star the repo if you find it useful!
 
 
 
-## Disclaimer
+## ⚠️ Disclaimer
 
 
 
