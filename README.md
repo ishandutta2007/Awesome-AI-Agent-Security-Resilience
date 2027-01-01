@@ -1,18 +1,12 @@
-# Awesome-AI-Agent-Security-Resilience
+# Awesome AI Agent Security & Resilience
 
-## Top AI Agent Security & Resilience Ecosystem
+## The Definitive AI Agent Security, AI-SPM & Agentic Resilience Ecosystem
 
-
-
-**Curated List of SaaS Products & Open-Source GitHub Projects**  
-
-*Focused on AI Agent State Recovery, Dependency Visualization, Posture Management & Runtime Defense*  
-
+**Curated Directory of Enterprise SaaS Platforms & Open-Source GitHub Projects**  
+*Focused on AI Agent State Recovery, Dependency Visualization, AI Security Posture Management (AI-SPM), Prompt Injection Defense & Runtime Guardrails*  
 **Last updated: January 2027**
 
-
-
-This repository tracks notable **SaaS platforms** and **open-source projects** for **AI Agent Security & Resilience**. These tools map agent topologies and dependencies, protect agent memory and state, detect posture misconfigurations, block malicious tool executions, and enable point-in-time recovery or rewind when autonomous agents fail or get compromised.
+This repository is a comprehensive, community-curated resource tracking the leading **SaaS platforms** and **open-source projects** for **AI Agent Security & Resilience**. As autonomous AI agents, MCP servers, and multi-agent workflows move into production, these tools map agent topologies and dependencies, protect agent memory and state, detect posture misconfigurations, block malicious tool executions, and enable point-in-time recovery or rewind when autonomous agents fail or get compromised.
 
 
 
